@@ -18,6 +18,8 @@ If you don't distribute in the EEA or the UK you can declare as a non-trader. Yo
 
 On a personal account that says trader, yes. An address and a phone number show on Google Play from **March 1, 2027**, for everyone and not only for people in Europe. Google's page doesn't say if a PO box is fine, so ask Play support before you count on one.
 
+In late November Google told [Android Headlines](https://www.androidheadlines.com/2026/11/google-play-force-developers-publish-home-addresses.html) it is looking at ways to show less. Nothing has changed yet. If your address worries you, read Google's page again in the last week of January and answer then.
+
 Saying non-trader just to hide an address is a bad idea. Google can remove the apps everywhere for a false answer.
 
 ## Can I change it later?
