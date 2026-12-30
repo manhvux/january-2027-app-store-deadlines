@@ -1,6 +1,6 @@
 # Three app store dates in early 2027
 
-A short checklist for anyone with a live iOS or Android app. I read the rules on Apple's and Google's own pages on December 29, 2026. Every item links to its source. This isn't legal advice.
+A short checklist for anyone with a live iOS or Android app. I read the rules on Apple's and Google's own pages on December 29 and 30, 2026. Every item links to its source. This isn't legal advice.
 
 | Date | Who | What |
 | --- | --- | --- |
@@ -25,6 +25,8 @@ Below iOS 26, `expo-age-range` returns `lowerBound: 18` without asking anyone. [
 
 ## January 12: two new answers in App Store Connect
 
+Map app or chat app? [Which answer fits](./apple-age-rating-shared-location-dating.md)
+
 App Store Connect > your app > App Information > Age Rating
 
 - [ ] **Shared Location.** Yes when one person can see where another person is, live or not, exact or rough. A map that only shows people themselves is a No.
@@ -35,12 +37,14 @@ Sources: [Apple's notice](https://developer.apple.com/news/?id=yxkh08us), [Apple
 
 ## February 1: trader or non-trader on Google Play
 
+Only ads, no sales, or worried about your home address? [Common cases](./google-play-trader-or-non-trader.md)
+
 Play Console > Manage account > Account details > About you
 
 - [ ] Prices, in-app purchases, ads, steady sales or running it as a business all point to trader. No single one decides it.
-- [ ] On a personal account a trader's address and phone number become public. Pick the phone number first.
+- [ ] On a personal account a trader's address and phone number are public from March 1, 2027, for everyone. Pick the phone number first.
 - [ ] Not in the EEA or the UK? Google lets you declare as a non-trader. You still have to declare.
-- [ ] As a trader, confirm each app too, under Monitor and improve > Policy and programs > App content. Have a link to your terms ready.
+- [ ] As a trader, confirm each app too, under Monitor and improve > Policy and programs > App content.
 
 Source: [Google's help page](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en)
 
