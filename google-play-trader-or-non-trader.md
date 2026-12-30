@@ -35,4 +35,4 @@ A trader can add a link for each app. Google shows it if you do.
 1. Play Console > Manage account > Account details > About you
 2. If you're a trader, for each app: Monitor and improve > Policy and programs > App content
 
-[All three dates](./README.md) · [Check your own app](https://storedue.vumanhsn97-062.workers.dev/google-play-trader-or-non-trader?from=github) (my site, the check is free)
+[All three dates](./README.md) · [Check your own app](https://storedue.acornfinds.com/google-play-trader-or-non-trader?from=github) (my site, the check is free)

@@ -50,7 +50,7 @@ Source: [Google's help page](https://support.google.com/googleplay/android-devel
 
 ## Check your own app
 
-I made [StoreDue](https://storedue.vumanhsn97-062.workers.dev/?from=github). Paste a store link and it shows what your public page says about each date. That's free. There's also a paid file for one app with the form answers and the code.
+I made [StoreDue](https://storedue.acornfinds.com/?from=github). Paste a store link and it shows what your public page says about each date. That's free. There's also a paid file for one app with the form answers and the code.
 
 Something here wrong or out of date? Open an issue with a link to the source.
 

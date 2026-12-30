@@ -23,4 +23,4 @@ Yes when it matches or introduces people. A companion with romantic or sexual ta
 
 Your store page can't tell you. A Yes shows there, but a No and a missing answer look the same. Open the form and look.
 
-[All three dates](./README.md) · [Check your own app](https://storedue.vumanhsn97-062.workers.dev/apple-age-rating-january-12?from=github) (my site, the check is free)
+[All three dates](./README.md) · [Check your own app](https://storedue.acornfinds.com/apple-age-rating-january-12?from=github) (my site, the check is free)
