@@ -1,6 +1,6 @@
 # Three app store dates in early 2027
 
-A short checklist for anyone with a live iOS or Android app. I read the rules on Apple's and Google's own pages on December 29 and 30, 2026. Every item links to its source. This isn't legal advice.
+A short checklist for anyone with a live iOS or Android app. I read the rules on Apple's and Google's own pages between December 29 and 31, 2026. Every item links to its source. This isn't legal advice.
 
 | Date | Who | What |
 | --- | --- | --- |
@@ -8,7 +8,24 @@ A short checklist for anyone with a live iOS or Android app. I read the rules on
 | January 12 | Every app on the App Store | Answer two new age rating questions |
 | February 1 | Every active Google Play developer account | Declare trader or non-trader |
 
+## Is your address public already?
+
+Both stores can show it in Europe and leave it off the page you see from the US. On December 31, 2026 I opened small apps that have their code on GitHub.
+
+| An address was public | US page | European page |
+| --- | --- | --- |
+| Google Play, 24 apps | 5 | 14 (UK) |
+| App Store, 15 apps | 0 | 6 (Ireland) |
+
+- [ ] Google Play: add `&gl=GB` to the end of your link and open the part about the developer.
+- [ ] App Store: put `/ie/` in place of the country in your link and look under Information, Provider.
+- [ ] Is it your home? Apple takes a P.O. Box from individuals. Google doesn't.
+
+Sources: [Apple on trader details in the EU](https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/), [Google on the payments profile address](https://support.google.com/paymentscenter/answer/7161426?hl=en)
+
 ## January 1: ask for an age range
+
+This date doesn't close anything. If your app doesn't ask yet, it still has to. For people who installed it before 2027 there is time until July 1.
 
 - [ ] Search your project for `DeclaredAgeRange` (iOS) or `age-signals` (Android). No result means nothing asks yet.
 - [ ] Treat "no" and "can't tell" as unknown. Unknown is never an adult.
@@ -50,7 +67,7 @@ Source: [Google's help page](https://support.google.com/googleplay/android-devel
 
 ## Check your own app
 
-I made [StoreDue](https://storedue.acornfinds.com/?from=github). Paste a store link and it shows what your public page says about each date. That's free. There's also a paid file for one app with the form answers and the code.
+I made [StoreDue](https://storedue.acornfinds.com/?from=github). Paste a store link and it opens the US and the European page, and shows what they say about your address and each date. That's free. There's also a paid file for one app with the form answers and the code.
 
 Something here wrong or out of date? Open an issue with a link to the source.
 
